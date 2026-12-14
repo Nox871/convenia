@@ -54,7 +54,7 @@ DEFAULT_CITY = None
 # Nominatim y Overpass son servicios públicos gratuitos de OpenStreetMap,
 # no una API con llave -- su política de uso pide identificar el cliente
 # con un User-Agent real, no simular un navegador.
-HEADERS = {"User-Agent": "Convenia/1.0 (proyecto academico UPB; contacto: u22212045@utp.edu.pe)"}
+HEADERS = {"User-Agent": "Convenia/1.0 (proyecto academico UPB; contacto: https://github.com/Nox871/convenia)"}
 
 
 def _get_active_supermarkets(conn) -> list[dict]:
